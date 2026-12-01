@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>p5.js + Three.js 3D 浮島場景</title>
+  <style>
+    /* 移除頁面預設邊距並隱藏捲軸，讓畫布滿版顯示 */
+    body { margin: 0; padding: 0; overflow: hidden; background-color: #a8d8ea; }
+  </style>
+  <!-- 引入 p5.js 核心函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <!-- 引入 Three.js 核心函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <!-- 先載入場景物件與角色類別定義 -->
+  <script src="scene.js"></script>
+  <!-- 再載入 p5.js 主程式控制渲染與互動 -->
+  <script src="sketch.js"></script>
+</body>
+</html>
